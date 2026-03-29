@@ -1,0 +1,8 @@
+{
+  "name": "FixIt Pro",
+  "description": "On-demand home service marketplace with AI diagnostics and real-time tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
